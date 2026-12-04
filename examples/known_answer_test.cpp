@@ -78,7 +78,7 @@
 
 // ------------ Specifying the solution ------------
 
-typedef Dune::FieldVector<double, 3> Vec;
+using Vec = Dune::FieldVector<double, 3>;
 
 namespace {
 
